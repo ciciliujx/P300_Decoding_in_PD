@@ -1,0 +1,16 @@
+# Python packages for e2_transfer.py (and the rest of the P300-PD analysis).
+# Exact versions the script was tested with. Needs Python >= 3.12.
+#
+# Install once, in a fresh environment:
+#   python3.12 -m venv .venv && source .venv/bin/activate      (Windows: .venv\Scripts\activate)
+#   pip install -r requirements.txt
+# or with conda:
+#   conda env create -f environment.yml && conda activate p300pd
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+mne==1.13.2
+pyriemann==0.12
+matplotlib==3.11.2
+joblib==1.6.0
